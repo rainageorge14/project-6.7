@@ -67,6 +67,4 @@ If the application scaled larger:
 
 ---
 
-# Deployment URL
-
-PASTE_YOUR_VERCEL_LINK_HERE
+https://project-6-7-git-main-rainageorge2-1782s-projects.vercel.app/
